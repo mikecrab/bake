@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  /* "Rustic Warmth" Palette */
+  --background: #F9F5F1; /* Warm Cream */
+  --foreground: #2C2520; /* Dark Earthy Brown */
+  --primary: #C68E59;    /* Toffee/Caramel */
+  --accent: #E6DCCD;     /* Soft Beige for cards/sections */
+  --muted: #8C847E;      /* Muted Brown/Grey */
+  --overlay: rgba(249, 245, 241, 0.9); /* Warm glassmorphism */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-overlay: var(--overlay);
+  
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
